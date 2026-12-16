@@ -1,8 +1,9 @@
 import pytest
 import torch
+
 from amn_arma.cli import sample
-from amn_arma.training import fit, parse_graph, loss_terms
 from amn_arma.models import AMN_ARMA_Model
+from amn_arma.training import fit, loss_terms, parse_graph
 
 
 def test_alignment_and_shape():

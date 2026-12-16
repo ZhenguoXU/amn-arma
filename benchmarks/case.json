@@ -1,0 +1,72 @@
+{
+  "config": {
+    "clusters": 3,
+    "epochs": 60,
+    "format": "bitcoin",
+    "hidden": 16,
+    "max_id": 500,
+    "negatives": 3,
+    "seeds": [
+      7,
+      19,
+      42
+    ],
+    "temperature": 0.2
+  },
+  "input_sha256": "6424ac981dad3a019f697fc1b9fcd85c19d8d9f039797758e9ffb6fea100c373",
+  "project": "amn_arma",
+  "runs": [
+    {
+      "metrics": {
+        "ap": 0.8351219004916931,
+        "degree_auc": 0.7557674009269357,
+        "roc_auc": 0.8203523618413145,
+        "silhouette": 0.33759424090385437
+      },
+      "seed": 7
+    },
+    {
+      "metrics": {
+        "ap": 0.8511264929842026,
+        "degree_auc": 0.756861124026464,
+        "roc_auc": 0.8334897614402288,
+        "silhouette": 0.2731902599334717
+      },
+      "seed": 19
+    },
+    {
+      "metrics": {
+        "ap": 0.8160339703356226,
+        "degree_auc": 0.7545362415890134,
+        "roc_auc": 0.798404553307258,
+        "silhouette": 0.25753092765808105
+      },
+      "seed": 42
+    }
+  ],
+  "runtime": {
+    "device": "CPU",
+    "python": "3.11",
+    "system": "Windows",
+    "torch": "2.2.1"
+  },
+  "schema": 1,
+  "summary": {
+    "ap": {
+      "mean": 0.8340941212705061,
+      "sd": 0.014344883734997704
+    },
+    "degree_auc": {
+      "mean": 0.7557215888474711,
+      "sd": 0.0009496819281423154
+    },
+    "roc_auc": {
+      "mean": 0.8174155588629338,
+      "sd": 0.014473229684117716
+    },
+    "silhouette": {
+      "mean": 0.2894384761651357,
+      "sd": 0.03464618237753272
+    }
+  }
+}
