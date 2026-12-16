@@ -2,6 +2,8 @@
 
 [返回首页](README.md) · [基础操作](QUICKSTART.md) · [训练与评估源码](src/amn_arma/study.py)
 
+另见[完整 Bitcoin-OTC 四层构建和十二组 ARMA 对照](PAPER_REPRODUCTION.md)。该实验使用独立的输入配置、检查点与数值基准。
+
 ## 1. 准备数据
 
 默认使用带有已知分组的四层生成图。JSON 接受 `features`、`relations` 和可选的 `labels`，各层共享节点行号。至少三条不同无向边构成一层，并须留有足够的互斥非边。特征须独立于留出的边。`--format bitcoin` 读取原始四列 CSV 或 gzip 文件，字段依次为源、目标、评分和时间。
