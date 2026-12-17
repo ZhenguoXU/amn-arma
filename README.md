@@ -1,6 +1,6 @@
 # AMN-ARMA · 多层图上的自适应滤波与表示学习
 
-[![CPU checks](https://github.com/chrisxu003/amn-arma/actions/workflows/test.yml/badge.svg)](https://github.com/chrisxu003/amn-arma/actions/workflows/test.yml)　[模型](src/amn_arma/models/amn_arma_model.py) · [训练目标](src/amn_arma/study.py) · [导出表示](QUICKSTART.md) · [复现实验](REPRODUCE.md)
+[![CPU checks](https://github.com/ZhenguoXU/amn-arma/actions/workflows/test.yml/badge.svg)](https://github.com/ZhenguoXU/amn-arma/actions/workflows/test.yml)　[模型](src/amn_arma/models/amn_arma_model.py) · [训练目标](src/amn_arma/study.py) · [导出表示](QUICKSTART.md) · [复现实验](REPRODUCE.md)
 
 *Adaptive ARMA filters for multiplex graph representation learning*
 
